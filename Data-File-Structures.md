@@ -1,4 +1,4 @@
-Data File Structures
+# Data File Structures
 
 ## Client Stores
 The client store folder (`%appdata%\clientstore\`) holds multiple files in it, one for each client which has been added to the system. They can be opened and edited through the New Client section of `frmDataEntry.vb`. 
