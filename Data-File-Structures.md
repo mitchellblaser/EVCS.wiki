@@ -47,9 +47,9 @@ For additional information about the file if you're offile, see `/settings/READM
 
 | Line # 	| Data Value     	| Data Type 	|
 |--------	|----------------	|-----------	|
-| 001    	| First Name     	| String    	|
-| 002    	| Last Name      	| String    	|
-| 003    	| Phone Number   	| String    	|
+| 001    	| Equipment MAX    	| String    	|
+| 002    	| Client MAX      	| String    	|
+| 003    	| Hire MAX   	        | String    	|
 
 ## User Store
 The user store file is special, as it is encrypted. As of the moment, it is also special because it uses a '.txt' file instead of an _EventSolutions Data File_, because that file type didn't exist when this was made.
