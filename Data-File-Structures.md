@@ -47,9 +47,10 @@ For additional information about the file if you're offile, see `/settings/READM
 
 | Line # | Data Value    | Data Type |
 | ------ | ------------- | --------- |
-| 001    | Equipment MAX | String    |
-| 002    | Client MAX    | String    |
-| 003    | Hire MAX      | String    |
+| 001    | Equipment MAX | Integer    |
+| 002    | Client MAX    | Integer    |
+| 003    | Hire MAX      | Integer    |
+| 004    | Calendar Entries MAX | Integer |
 
 ## User Store
 The user store file is special, as it is encrypted. As of the moment, it is also special because it uses a '.txt' file instead of an _EventSolutions Data File_, because that file type didn't exist when this was made.
